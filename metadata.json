@@ -1,0 +1,8 @@
+{
+  "name": "Precios de Autos Usados",
+  "description": "Visualizador de precios de mercado y análisis de autos usados en Chile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
